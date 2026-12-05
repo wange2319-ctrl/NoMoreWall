@@ -1,0 +1,278 @@
+proxies:
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸[www.v2nodes.com] ss-US-1620...
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  port: 42878
+  server: 23.230.52.119
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇺🇸[www.v2nodes.com] ss-US-1616...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.107.188
+  type: ss
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #1'
+  network: ws
+  port: 443
+  server: US122207.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 003819b5-4c28-42df-a60a-e203f73e7e17
+  ws-opts:
+    headers:
+      Host: US122207.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 443
+  server: US032023.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: de1de8a8-9aaa-466c-b2bd-a5d83196f026
+  ws-opts:
+    headers:
+      Host: US032023.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #3'
+  network: ws
+  port: 443
+  server: US032014.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 88181a86-1e7d-4103-92f1-7cf459227712
+  ws-opts:
+    headers:
+      Host: US032014.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #4'
+  network: ws
+  port: 443
+  server: US122209.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 30308a78-af50-41e5-a26f-3da758a8a72f
+  ws-opts:
+    headers:
+      Host: US122209.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #5'
+  network: ws
+  port: 443
+  server: US032024.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 9465821e-3544-4a52-bade-887e5ea5d063
+  ws-opts:
+    headers:
+      Host: US032024.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #6'
+  network: ws
+  port: 443
+  server: US032018.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 3fe157eb-6a03-4046-9ce3-3a303cb7c7c9
+  ws-opts:
+    headers:
+      Host: US032018.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #7'
+  network: ws
+  port: 443
+  server: US032022.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: a7313b7d-b1d9-4f5b-a212-4fa48a9a2394
+  ws-opts:
+    headers:
+      Host: US032022.ssgreen.org
+    path: /wes
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #9'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #11'
+  network: ws
+  port: 443
+  server: US032022.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0ce448f4-f43f-4d73-adc3-6ed72fc2b4df
+  ws-opts:
+    headers:
+      Host: US032022.ssgreen.org
+    path: /wes
+- name: '🇺🇸 美国 | USA #12'
+  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
+  port: 443
+  server: 186.241.106.5
+  skip-cert-verify: true
+  sni: 186.241.106.5
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #14'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #15'
+  network: ws
+  port: 443
+  server: US032019.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 92633f33-ccb6-4eba-a277-ff95d04027cb
+  ws-opts:
+    headers:
+      Host: US032019.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #16'
+  network: ws
+  port: 443
+  server: US122206.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: eac8a821-f188-4441-bc1c-f01f6be860b0
+  ws-opts:
+    headers:
+      Host: US122206.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #17'
+  network: ws
+  port: 443
+  server: US032021.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 918206e7-0429-423a-b36d-6154fb801761
+  ws-opts:
+    headers:
+      Host: US032021.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #18'
+  network: ws
+  port: 443
+  server: US032017.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5d43d3cc-044f-448c-b570-618193b17c96
+  ws-opts:
+    headers:
+      Host: US032017.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #19'
+  network: ws
+  port: 443
+  server: US122201.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: caf59ea6-b5a1-4881-88e7-d268b6762324
+  ws-opts:
+    headers:
+      Host: US122201.ssgreen.org
+    path: /wes
