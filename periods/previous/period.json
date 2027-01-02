@@ -1,0 +1,50 @@
+{
+  "generated_at": "2027-01-02T14:00:39+08:00",
+  "retention": "current_and_previous_only",
+  "files": {
+    "list.best.meta.yml": {
+      "size": 428256,
+      "sha256": "721f75eab5515773af4ca5660bff6e78f0f8dedac972c54581c047d1c50daef4"
+    },
+    "list.best.yml": {
+      "size": 421908,
+      "sha256": "746e9e4ab65da8e1487ccc21467f62c147a4ebf2cd690aeca8e8caf1fb1395e0"
+    },
+    "list.best.txt": {
+      "size": 13516,
+      "sha256": "54c5b9daaf0e064618c668db7844ab8e352b5e087d1d088d4edaefa49181909d"
+    },
+    "list.meta.yml": {
+      "size": 498968,
+      "sha256": "e68ddfe690672eae749eaaa311a33cced4a16771b6a6e200e7a8df54b6064429"
+    },
+    "list.yml": {
+      "size": 442283,
+      "sha256": "1f0c8b85add31d4d0b1c4a99ca5f2e5f4baf5a5233cb49d7eb8d2ee6ee9e604b"
+    },
+    "list.txt": {
+      "size": 80800,
+      "sha256": "da29cd9ac16c22bf708eec60a5b9820d89c955a6bcaed6f053725e8d4f4f857b"
+    },
+    "list_raw.txt": {
+      "size": 60598,
+      "sha256": "e2cf00d2233146d3f606099242f903b2c2ab04109e002c8ed758b0bb956979e5"
+    },
+    "list_result.csv": {
+      "size": 1205,
+      "sha256": "c2f7e8f6c18477e705c12896445bde8066c8634c41865ab7badd4786e7dd8c4d"
+    },
+    "list_best_report.csv": {
+      "size": 17943,
+      "sha256": "5612e2a85e82a0c524be6567efedad25cfd47605529c84ab07c5fe2d99feafe4"
+    },
+    "nodes.best.meta.yml": {
+      "size": 16709,
+      "sha256": "2f3ee50afecda237c7cc6afd0811a50bddeaa38fb88030a44f49b5330212b1fa"
+    },
+    "nodes.best.yml": {
+      "size": 11949,
+      "sha256": "a652a9d32b5b1c08f9f4e2dcc2a452caf6ec4da6e3477aff3bdfeeb7dda9ed8a"
+    }
+  }
+}
